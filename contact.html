@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Certificate Portal</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0609cc, #060c15);
+      color: #fff;
+      min-height: 100vh;
+    }
+    /* Navbar Styling */
+    .navbar {
+      background: linear-gradient(135deg, #6a11cb, #060c15);
+      padding: 15px;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+    }
+    .nav-link {
+      color: #fff !important;
+      margin-right: 15px;
+      transition: 0.3s;
+    }
+    .nav-link:hover {
+      color: #ffd700 !important;
+    }
+
+    .content {
+      max-width: 700px;
+      margin: 50px auto;
+      padding: 40px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+    }
+    h2 {
+      font-weight: bold;
+      color: #2575fc;
+    }
+    p {
+      color: #555;
+    }
+
+    /* Form Styling */
+    .form-control {
+      border-radius: 10px;
+      box-shadow: none;
+      border: 1px solid #ddd;
+      margin-bottom: 15px;
+      transition: 0.3s;
+    }
+    .form-control:focus {
+      border-color: #2575fc;
+      box-shadow: 0px 0px 8px rgba(37, 117, 252, 0.3);
+    }
+    .btn-light {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: #fff;
+      font-weight: bold;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    .btn-light:hover {
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      transform: scale(1.05);
+    }
+
+    /* Contact Info */
+    .contact-info h4 {
+      color: #6a11cb;
+      margin-top: 20px;
+      font-weight: 600;
+    }
+    .contact-info p {
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <a class="navbar-brand" href="index.html">Certificate Portal</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="certificate.html">Upload</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <div class="content">
+    <h2 class="text-center">Contact Us</h2>
+    <p class="text-center">Have questions, suggestions, or need support? We’re here to help! 
+       Use the form below to reach out, or contact us through our official details.</p>
+
+    <form class="mt-4">
+      <input type="text" class="form-control" placeholder="Your Name" required>
+      <input type="email" class="form-control" placeholder="Your Email" required>
+      <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+      <button type="submit" class="btn btn-light btn-block mt-3">Send Message</button>
+    </form>
+
+    <div class="contact-info text-center mt-5">
+      <h4>Our Office</h4>
+      <p>123 Knowledge Street, Learning City, India</p>
+      <h4>Email</h4>
+      <p>support@certificateportal.com</p>
+      <h4>Phone</h4>
+      <p>+91 98765 43210</p>
+    </div>
+  </div>
+</body>
+</html>

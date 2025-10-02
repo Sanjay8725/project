@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate Upload Portal</title>
+  <!-- Bootstrap 4 CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0609cc, #060c15);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .card {
+      width: 100%;
+      max-width: 500px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+    }
+    .card h1 {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .form-group label {
+      font-weight: 600;
+      color: #444;
+    }
+    .btn-custom {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      border: none;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn-custom:hover {
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+      transform: scale(1.03);
+    }
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-top: 5px;
+    }
+    .upload-box h2 {
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+    <a class="navbar-brand" href="index.html">Certificate Portal</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="certificate.html">Upload</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="card">
+    <h1>Certificate Upload Portal</h1>
+    <form method="post" action="certificate.php" enctype="multipart/form-data" id="mainForm">
+      <div class="form-group">
+        <input type="text" class="form-control" name="name" placeholder="Name" required>
+      </div>
+      <div class="form-group">
+        <input type="text" class="form-control" name="register" placeholder="Register No" required>
+      </div>
+          <div class="form-group">
+                    <select class="form-control" name="batch" required>
+                        <option value="" disabled selected>Select your batch</option>
+                        <option value="2022-2026">2022-2026</option>
+                        <option value="2023-2027">2023-2027</option>
+                        <option value="2024-2028">2024-2028</option>
+                        <option value="2025-2029">2025-2029</option>
+                        <option value="2026-2030">2026-2030</option>
+                        <option value="2027-2031">2027-2031</option>
+                        <option value="2028-2032">2028-2032</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <select class="form-control" name="academic_Year" required>
+                        <option value="" disabled selected>Select academic year</option>
+                        <option value="2019-2020">2019</option>
+                        <option value="2020-2021">2020</option>
+                        <option value="2021-2022">2021</option>
+                        <option value="2022-2023">2022</option>
+                        <option value="2023-2024">2023</option>
+                        <option value="2024-2025">2024</option>
+                        <option value="2025-2026">2025</opt5on>
+                        <option value="2026-2027">2026</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <select class="form-control" name="year" required>
+                        <option value="" disabled selected>Select current year</option>
+                        <option value="1">First Year</option>
+                        <option value="2">Second Year</option>
+                        <option value="3">Third Year</option>
+                        <option value="4">Fourth Year</option>
+                    </select>
+                </div>
+      <div class="form-group">
+        <select class="form-control" name="semester" required>
+          <option disabled selected value="">Semester</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <select class="form-control" name="campus" required>
+          <option disabled selected value="">Inside / Outside Campus</option>
+          <option>Inside Campus</option>
+          <option>Outside Campus</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <select class="form-control" name="certificate_type" required>
+          <option disabled selected value="">Certificate Type</option>
+          <option>Paper Presentation</option>
+          <option>Workshop</option>
+          <option>Seminar</option>
+          <option>Project Expo</option>
+          <option>Technical Event</option>
+          <option>Non-Technical Event</option>
+          <option>Blood Donation</option>
+          <option>NSS</option>
+          <option>YRC</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <input type="text" class="form-control" name="certificate_title" placeholder="Certificate Title" required>
+      </div>
+      <div class="form-group">
+        <select class="form-control" name="cer_status" required>
+          <option disabled selected value="">Prize Won / Participant</option>
+          <option>Prize Won</option>
+          <option>Participant</option>
+          <option>Achievement</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="from">From Date</label>
+        <input type="date" class="form-control" id="from" name="from_date">
+      </div>
+      <div class="form-group">
+        <label for="to">To Date</label>
+        <input type="date" class="form-control" id="to" name="to_date">
+      </div>
+      <div class="form-group upload-box">
+        <h2>Upload Certificate PDF</h2>
+        <input type="file" id="pdfFile" name="certificate_pdf" accept="application/pdf" required>
+        <p class="error" id="errorMsg"></p>
+      </div>
+      <button type="submit" class="btn btn-custom btn-block">Submit</button>
+    </form>
+  </div>
+  <!-- Bootstrap 4 JS (Optional for form styling) -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById("mainForm").addEventListener("submit", function(e) {
+      const fileInput = document.getElementById("pdfFile");
+      const errorMsg = document.getElementById("errorMsg");
+      errorMsg.textContent = "";
+      if (fileInput.files.length > 0) {
+        const file = fileInput.files[0];
+        if (file.type !== "application/pdf") {
+          errorMsg.textContent = "Only PDF files are allowed!";
+          e.preventDefault();
+          return;
+        }
+        if (file.size > 10 * 1024 * 1024) {
+          errorMsg.textContent = "File size must be less than 10 MB!";
+          e.preventDefault();
+          return;
+        }
+      }
+    });
+  </script>
+  <script>
+        document.getElementById('academicForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const batch = document.getElementById('batch');
+            const academicYear = document.getElementById('academicYear');
+            const year = document.getElementById('year');
+            
+            if (batch.value && academicYear.value && year.value) {
+                document.getElementById('selectedBatch').textContent = batch.options[batch.selectedIndex].text;
+                document.getElementById('selectedAcademicYear').textContent = academicYear.options[academicYear.selectedIndex].text;
+                document.getElementById('selectedYear').textContent = year.options[year.selectedIndex].text;
+                
+                document.getElementById('result').style.display = 'block';
+                
+                // Smooth scroll to results
+                document.getElementById('result').scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    </script>
+
+</body>
+</html>
